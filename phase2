@@ -1,0 +1,76 @@
+Act as a senior platform engineer working in the existing AIPDLC Gate repository.
+
+MISSION
+
+Make AIPDLC self-service for repository teams and verifiably enforceable for platform owners. A team outside CPX should be able to onboard a supported repository from the published instructions, understand its applicable controls, and prove that a mandatory violation blocks merge. Another platform team should be able to certify a new evidence adapter through a published contract and test suite.
+
+Build on the current implementation of Evidence Guard, Architecture Drift Radar, TDD Guard, defect memory, policy resolution, CLI, and reporting. Inspect the repository to confirm how they work. Preserve current CPX integrations and documented CLI, schema, and exit-code contracts. Follow repository instructions and use existing Git, CI, and approved artifact infrastructure. Introduce no database, hosted LLM, or new runtime service.
+
+PHASE 0 — BASELINE AND DESIGN
+
+1. Inspect the CLI entry points, manifest and evidence schemas, policy resolver, trusted evidence boundary, Maven/JUnit integration, CI wrappers, existing commands, and test fixtures. Run the relevant existing tests and record the baseline.
+2. Produce a short implementation plan with source references. Identify reusable code, current owners of policy and enforcement, supported integration paths, compatibility risks, and any platform capabilities that need verification.
+3. Write one architecture decision record covering:
+   - Which data belongs in the repository manifest and which belongs in protected configuration.
+   - How CI enforcement is independently verified.
+   - How adapters contribute evidence while the gate retains control applicability and verdict authority.
+   - How existing callers migrate and how an upgrade can be rolled back.
+4. Continue with the independently implementable work below. If a live SCM operation requires permissions you lack, record the exact blocker and continue with implementation and fixture-based verification. Distinguish fixture results from live results.
+
+WORK PACKAGE 1 — SELF-SERVICE ONBOARDING AND PREFLIGHT
+
+Use existing command conventions. Proposed command names are `aipdlc onboard` and `aipdlc preflight`.
+
+- Generate the smallest repo manifest and CI integration needed for a supported profile. Reuse existing build or test outputs. Support non-interactive use and a dry run that shows the planned changes. Keep reruns idempotent. Preserve user edits and report conflicts with file paths and a resolution.
+- Keep repository-supplied inputs separate from authoritative enrolment data. Resolve enforce mode, mandatory policy, and trusted CI identity from protected configuration.
+- Report the effective profile and policy version, applicable controls, expected evidence producers, and readiness blockers. Provide stable machine-readable reason codes and human-readable remediation.
+- Distinguish supported, unsupported, and not applicable for each control. Supported means an approved evidence path exists. Unsupported mandatory controls prevent enforcement readiness. During enforcement, missing, invalid, or failed mandatory proof must yield the existing build-breaking outcome.
+- Test first run, rerun, malformed and old manifests, existing custom CI, and a profile with a mandatory control that the selected adapter cannot supply.
+
+Acceptance: A developer in a supported non-CPX sample repository can follow the guide, generate the integration, and produce a preflight result from a clean checkout. An unchanged second run produces no file diff.
+
+WORK PACKAGE 2 — PROTECTED ENROLMENT AND ENFORCEMENT VERIFICATION
+
+- Reuse an existing protected registry if available. Otherwise, represent enrolment in protected Git. Record the repository and application identifiers, expected protected branch scope, policy profile, required check identity, and owner.
+- Add a read-only reconciliation command or CI job using approved SCM access. Compare declared enrolment with effective enforcement. Verify the required check and its trusted publisher where the platform exposes that identity. Evaluate branch coverage and applicable bypass settings. Use a stable output contract and retain reports in existing CI artifacts.
+- Distinguish verified, drift detected, and unverifiable. Treat missing access, unavailable APIs, and a missing required protection as separate outcomes. Only report verified when the observed settings support that conclusion. Never infer enforcement from a workflow filename or a successful job alone.
+- Exercise missing and renamed checks, wrong publisher where observable, missing branch protection, unavailable API, and platform settings you cannot verify. Use mocked responses for automated tests and an authorized pilot repository for live verification.
+
+Acceptance: An authorized pilot shows a mandatory violation causing a failing gate outcome and the SCM preventing merge. A corrected change passes the gate. The reconciler detects a missing required protection in a controlled test. One platform integration must be complete before adding another.
+
+WORK PACKAGE 3 — ADAPTER CERTIFICATION
+
+- Reuse the existing versioned evidence schema and extension points. Document inputs, outputs, supported versions, capability declaration, provenance responsibilities, and failure semantics. Adapter-produced output must pass the existing evidence verification path.
+- Build a reusable conformance suite with fixtures and expected verdicts for valid evidence, stale or wrong-revision evidence, malformed input, skipped or zero tests, absent artifacts, and unsupported controls. Add a case proving that an unapproved source cannot satisfy a mandatory control.
+- Certify the existing Java/Maven adapter and one contrasting non-CPX evidence producer using the same suite. Keep language and CI-specific behavior at the integration boundary.
+- Publish a support matrix showing the tested combination of stack, CI platform, controls, and evidence format. Document the supported path for contributing an adapter, including ownership and compatibility expectations.
+
+Acceptance: A second team can use the contract documentation and conformance suite to add an adapter without modifying core decision logic.
+
+ENGINEERING STANDARDS
+
+- Follow the repository's formatter, linter, naming, error handling, and dependency conventions. Reuse the current parser, policy resolver, verifiers, verdicts, and reporters where they fit. Keep CLI parsing, policy decisions, and SCM-specific integrations independently testable.
+- Prefer small, cohesive changes. Add an interface when it serves a concrete second integration or isolates an external boundary. Explain new dependencies and public contract changes in the PR.
+- Preserve backwards compatibility for supported manifests and consumers. Test existing CPX entry points and any proof-packet consumers affected by the changes.
+- Test critical negative paths with exact verdict, exit code, and reason-code assertions. Verify that report publication cannot turn a failing gate into a successful CI job. Use bounded timeouts and explicit errors for SCM calls. Keep credentials and sensitive raw evidence out of logs and proof packets.
+- Run the repository-standard format, lint, build, and test commands. Record commands and actual results. Keep fixture evidence, observed pilot outcomes, proposed work, and unresolved blockers clearly identified.
+- Deliver reviewable PRs in work-package order, with migration and rollback notes for each change that affects consumers. Preserve mandatory enforcement during rollback.
+
+PILOT AND DELIVERABLES
+
+Use an existing CPX consumer for compatibility and an approved non-CPX repository for portability. Include a monorepo or infrastructure repository if an owner and supported path are available. Give the non-CPX team the setup guide and record where they need help. Capture elapsed onboarding time, assisted steps, and time to first actionable result. Report sample size and collection method.
+
+Deliver the implementation, repository-owner quick start, platform-operator runbook, supported integration matrix, architecture decision record, automated verification results, and links to authorized pilot evidence. The first release is complete when the documented onboarding path works for a supported non-CPX repository and the pilot proves that failed mandatory proof prevents merge.
+
+E4 EVIDENCE INDEX
+
+Create a concise evidence index in the project's existing documentation structure. Link each claim to a PR, decision record, CI run, pilot result, or reviewer feedback. Include:
+- The original adoption problem and a measured or documented baseline.
+- Key technical decisions, alternatives considered, and trade-offs.
+- The part of the solution reused by a second team or repository.
+- Evidence that a failing change was blocked and a corrected change passed.
+- Before/after onboarding effort where measured, with sample size.
+- Operating ownership, support handoff, migration, and rollback.
+- Open limitations and lessons learned.
+
+Use the official E4 rubric if it is supplied. Leave rubric mapping pending otherwise. Credit the people who made decisions, implemented changes, reviewed the design, or onboarded a repository. Record contributions only where supported by evidence.
