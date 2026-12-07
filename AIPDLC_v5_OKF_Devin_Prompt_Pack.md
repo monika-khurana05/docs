@@ -2,6 +2,8 @@
 
 Proposed design | 07 December 2026. Master prompt and all ten task prompts. Use the companion PDF for illustrated architecture.
 
+> **Revision 1.1 — mandatory reuse-first amendment (7 December 2026).** Before implementation, read [Official OKF Skills Integration Plan](AIPDLC_v5_OKF_Official_Skills_Integration_Plan.md). It supersedes any instruction below to build a duplicate OKF parser, validator, scanner, generator or consumer. Reuse the pinned upstream skills, validator and scanner by default; a custom replacement requires a demonstrated gap, approved ADR and differential tests. Task 002A is mandatory after Task 001 and before Task 002; follow the detailed subtasks and amendments in the integration plan. The original PDF is retained as a historical baseline.
+
 ## Executive overview
 
 ### Purpose
@@ -247,6 +249,8 @@ One focused PR for each task. Include problem, design decisions, paths/classes c
 
 ## Task 001 - Architecture assessment and technical design
 
+**Revision 1.1 amendment (mandatory):** First assess upstream OKF skills, scripts, references, dependencies and licence at the pinned candidate revision in the integration plan. Approve reuse and security boundaries before implementation.
+
 ### Objective and scope
 
 Follow the master prompt. Analyse the existing AIPDLC repository before changing production code. Inspect gate lifecycle, configuration and policy loading, DefectMemory.md, Evidence Guard, Architecture Drift Radar, TDD Guard, PR review, security and quality controls, CI, CLI, reporting/evidence models, onboarding, and Release Confidence integration. Do not assume components exist; cite verified file paths, class names and interfaces.
@@ -276,6 +280,8 @@ Architecture docs, ADRs, component/sequence/deployment diagrams, config examples
 Every proposed integration maps to actual code. Reuse existing functionality. No new DB/LLM/AI runtime. Backward compatibility, migration and security boundaries are explicit. Interfaces and responsibilities defined. Baseline tests actually executed, blockers documented. Submit design for human approval; no production implementation in this task.
 
 ## Task 002 - OKF Core Engine
+
+**Revision 1.1 amendment (mandatory):** Complete Task 002A first. Use official validate.py and scan.py through secure deterministic adapters (002B). Do not build a competing parser or validator by default. Use custom implementation only for a proven gap with approved ADR and differential fixtures.
 
 ### Objective
 
@@ -307,6 +313,8 @@ Official examples consumed correctly; separate configurable enterprise validatio
 
 ## Task 003 - Deterministic knowledge resolution
 
+**Revision 1.1 amendment (mandatory):** Reuse official scan.py and okf-consume trust and freshness semantics; add only deterministic enterprise selectors, coverage checks and context output. Pin evaluation time.
+
 ### Objective
 
 Follow master and Task 002 contracts. Implement lightweight deterministic discovery and in-memory graph with no embeddings, LLM or vector store. Select relevant knowledge for requirements and source changes without loading every concept into agent context.
@@ -337,6 +345,8 @@ Identical inputs/revision produce identical selection/order. Every selection exp
 
 ## Task 004 - Defect Memory 2.0 migration
 
+**Revision 1.1 amendment (mandatory):** Use okf-generate for source-backed draft authoring, updating and migration; retain reconciliation/idempotence tooling for legacy DefectMemory. Never self-verify.
+
 ### Objective
 
 Follow master and approved Task 002 design. Replace dependence on monolithic DefectMemory.md with modular, searchable, governable OKF concepts without historical loss or breaking current consumers.
@@ -366,6 +376,8 @@ Inconsistent headings, malformed entries, duplicates, missing metadata, Unicode,
 Every migrated entry traceable; ambiguous/unmigrated records explicitly reported; migration idempotent; legacy workflow continues; draft knowledge unapproved; targeted discovery works. Deliver tool, sample bundles, reconciliation, rollback, tests and PR.
 
 ## Task 005 - Enterprise knowledge governance
+
+**Revision 1.1 amendment (mandatory):** Use upstream trust, lifecycle and freshness rules; independent protected enterprise approvals and mandatory policy authority are separate.
 
 ### Objective
 
@@ -401,6 +413,8 @@ Deterministic explainable merge; enterprise mandatory cannot weaken; scoped time
 
 ## Task 006 - Knowledge Intelligence Guard
 
+**Revision 1.1 amendment (mandatory):** Run official validator through protected offline adapter. Required tool error or incomplete results fail closed. Require runtime attestation only where protected policy mandates it.
+
 ### Objective
 
 Follow master and Tasks 003-005. Integrate approved knowledge with deterministic executable controls. Applicable mandatory violations and missing required proof must break the build. Extend existing guard framework, not a competing execution engine.
@@ -434,6 +448,8 @@ Valid implementation passes; known defect recurrence fails; deleted regression t
 No silent pass without actual mandatory execution; explainable applicability; every finding linked to source and control; CI/developer reports; existing guard compatibility; verified negative results. Deliver integrated implementation, fixtures, real failed pipeline evidence and regression proof.
 
 ## Task 007 - Existing guards and Release Confidence
+
+**Revision 1.1 amendment (mandatory):** Execute attestation pilot 007A. Bind approved computations, executor/attester, receipt, commit/build and actual verdict to Evidence Guard. Suppress failed-attestation values; no arbitrary bundle code.
 
 ### Objective
 
@@ -469,6 +485,8 @@ Existing guard behaviour remains functional; shared resolved context; no duplica
 
 ## Task 008 - Devin skills and continuous learning
 
+**Revision 1.1 amendment (mandatory):** Wrap the official okf-consume (read-only, per-concept provenance/trust/status/freshness and applicable attestation) and okf-generate (draft write/migrate/update and validate). Verify installed Devin capability or explicit SKILL.md fallback.
+
 ### Objective
 
 Follow master and Tasks 003-006. Enable Devin and other coding agents to proactively use approved knowledge, while CI remains AI-vendor-neutral.
@@ -498,6 +516,8 @@ Targeted discovery and bounded context; avoid repeated whole-repo scans and unne
 Backwards compatible instructions; documented versioned skills; agent resolves context via generic CLI; agent instructions cannot suppress controls; new knowledge remains draft until reviewed; demonstrate full representative task; record actual available metrics. Deliver skills, example sessions, PR templates, diagrams and governance tests.
 
 ## Task 009 - Enterprise onboarding and generic CI/CD
+
+**Revision 1.1 amendment (mandatory):** Include approved immutable offline distribution of both official skill trees, scripts and pinned Python dependencies. CI invokes scripts directly, never the agent.
 
 ### Objective
 
@@ -532,6 +552,8 @@ Trusted binary/policy from protected sources; least CI privilege; no secrets exp
 New repo without core modification; existing workflows preserved; multiple stacks demonstrated; real CI failure on mandatory violation; actionable configuration errors; upgrade without losing behaviour; tested rollback. Deliver onboarding tool, schemas, reusable pipelines, sample repos and actual E2E evidence.
 
 ## Task 010 - Production readiness and E4 evidence
+
+**Revision 1.1 amendment (mandatory):** Run upstream conformance/differential tests, skills read-only/provenance, attestation positive/negative, actual offline CI and independent security review. No fabricated ACU savings.
 
 ### Objective
 
