@@ -1,0 +1,222 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R 9 0 R 11 0 R] /Count 4 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 3131 >>
+stream
+0.10 0.17 0.25 rg 0 785 595 57 re f
+1 1 1 rg BT /F2 10 Tf 1 0 0 1 42 807 Tm (ENGINEERING STRATEGY  /  INTENT-DRIVEN DEVELOPMENT) Tj ET
+0.04 0.43 0.43 rg BT /F2 10 Tf 1 0 0 1 42 748 Tm (01 / EXECUTIVE POSITIONING) Tj ET
+0.10 0.17 0.25 rg BT /F2 25 Tf 1 0 0 1 42 716 Tm (Intent-Driven Development) Tj ET
+0.31 0.37 0.43 rg BT /F1 11 Tf 1 0 0 1 42 692 Tm (From business intent to independently verified software) Tj ET
+0.04 0.43 0.43 rg BT /F2 14 Tf 1 0 0 1 42 657 Tm (The proposition) Tj ET
+0.10 0.17 0.25 rg BT /F1 11 Tf 1 0 0 1 42 634 Tm (Intent-Driven Development \(IDD\) makes desired business outcomes, constraints) Tj ET
+0.10 0.17 0.25 rg BT /F1 11 Tf 1 0 0 1 42 618 Tm (and verification criteria explicit and durable. Agents derive context-grounded) Tj ET
+0.10 0.17 0.25 rg BT /F1 11 Tf 1 0 0 1 42 602 Tm (specifications, implement approved changes and validate the original intent.) Tj ET
+0.92 0.96 0.96 rg 42 513 511 70 re f
+0.04 0.43 0.43 rg BT /F2 13 Tf 1 0 0 1 54 563 Tm (SDD is a mechanism within IDD, not an obsolete practice.) Tj ET
+0.10 0.17 0.25 rg BT /F1 11 Tf 1 0 0 1 54 544 Tm (Specifications express intent; tests and evidence demonstrate alignment.) Tj ET
+0.10 0.17 0.25 rg BT /F1 10 Tf 1 0 0 1 54 528 Tm (The differentiator is the end-to-end operating model, not a new acronym.) Tj ET
+0.04 0.43 0.43 rg BT /F2 14 Tf 1 0 0 1 42 486 Tm (Three complementary engineering disciplines) Tj ET
+0.10 0.17 0.25 rg BT /F2 11 Tf 1 0 0 1 42 463 Tm (TDD  /  Test-Driven Development) Tj ET
+0.31 0.37 0.43 rg BT /F1 10 Tf 1 0 0 1 42 447 Tm (Use failing tests and implementation feedback to verify expected behaviour.) Tj ET
+0.10 0.17 0.25 rg BT /F2 11 Tf 1 0 0 1 42 420 Tm (SDD  /  Spec-Driven Development) Tj ET
+0.31 0.37 0.43 rg BT /F1 10 Tf 1 0 0 1 42 404 Tm (Use durable specifications to guide plans, implementation and validation.) Tj ET
+0.10 0.17 0.25 rg BT /F2 11 Tf 1 0 0 1 42 377 Tm (IDD  /  Intent-Driven Development) Tj ET
+0.31 0.37 0.43 rg BT /F1 10 Tf 1 0 0 1 42 361 Tm (Maintain the business objective and constraints across discovery and delivery.) Tj ET
+0.04 0.43 0.43 rg BT /F2 14 Tf 1 0 0 1 42 334 Tm (Why it matters for enterprise delivery) Tj ET
+0.10 0.17 0.25 rg BT /F1 11 Tf 1 0 0 1 42 311 Tm (Large changes require impact discovery, capability reuse, architecture alignment) Tj ET
+0.10 0.17 0.25 rg BT /F1 11 Tf 1 0 0 1 42 295 Tm (and cross-system verification before a team can claim the right solution was built.) Tj ET
+0.10 0.17 0.25 rg BT /F1 11 Tf 1 0 0 1 42 279 Tm (A specification alone is not evidence of an achieved business outcome.) Tj ET
+0.04 0.43 0.43 rg BT /F2 14 Tf 1 0 0 1 42 251 Tm (Leadership message) Tj ET
+0.10 0.17 0.25 rg BT /F1 11 Tf 1 0 0 1 42 228 Tm (Move from specification-led coding to intent-led, context-grounded,) Tj ET
+0.10 0.17 0.25 rg BT /F1 11 Tf 1 0 0 1 42 212 Tm (evidence-governed delivery. Measure business alignment and delivery quality.) Tj ET
+0.04 0.43 0.43 RG 0.8 w 42 52 m 553 52 l S
+0.31 0.37 0.43 rg BT /F1 9 Tf 1 0 0 1 42 34 Tm (11 DEC 2026  |  v1.0  |  Concept proposal - sanitised example) Tj ET
+0.04 0.43 0.43 rg BT /F2 9 Tf 1 0 0 1 535 34 Tm (1) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 3707 >>
+stream
+0.10 0.17 0.25 rg 0 785 595 57 re f
+1 1 1 rg BT /F2 10 Tf 1 0 0 1 42 807 Tm (ENGINEERING STRATEGY  /  INTENT-DRIVEN DEVELOPMENT) Tj ET
+0.04 0.43 0.43 rg BT /F2 10 Tf 1 0 0 1 42 748 Tm (02 / REFERENCE ARCHITECTURE) Tj ET
+0.10 0.17 0.25 rg BT /F2 25 Tf 1 0 0 1 42 716 Tm (An intent-led lifecycle) Tj ET
+0.31 0.37 0.43 rg BT /F1 11 Tf 1 0 0 1 42 692 Tm (Conceptual mapping of the existing programme components) Tj ET
+0.92 0.96 0.96 rg 42 607 485 48 re f
+0.04 0.43 0.43 rg BT /F2 12 Tf 1 0 0 1 53 639 Tm (01  RIA / Atom / Lexicon) Tj ET
+0.10 0.17 0.25 rg BT /F1 10 Tf 1 0 0 1 53 621 Tm (Discover and decompose business intent; identify domain requirements.) Tj ET
+0.04 0.43 0.43 RG 0.8 w 284 607 m 284 587 l S
+0.04 0.43 0.43 RG 0.8 w 280 591 m 284 587 l S
+0.04 0.43 0.43 RG 0.8 w 288 591 m 284 587 l S
+0.92 0.96 0.96 rg 42 537 485 48 re f
+0.04 0.43 0.43 rg BT /F2 12 Tf 1 0 0 1 53 569 Tm (02  Atlas / Knowledge Graph) Tj ET
+0.10 0.17 0.25 rg BT /F1 10 Tf 1 0 0 1 53 551 Tm (Ground decisions in approved capabilities, dependencies and evidence.) Tj ET
+0.04 0.43 0.43 RG 0.8 w 284 537 m 284 517 l S
+0.04 0.43 0.43 RG 0.8 w 280 521 m 284 517 l S
+0.04 0.43 0.43 RG 0.8 w 288 521 m 284 517 l S
+0.92 0.96 0.96 rg 42 467 485 48 re f
+0.04 0.43 0.43 rg BT /F2 12 Tf 1 0 0 1 53 499 Tm (03  PRISM) Tj ET
+0.10 0.17 0.25 rg BT /F1 10 Tf 1 0 0 1 53 481 Tm (Derive traceable specifications, technical plans and work items.) Tj ET
+0.04 0.43 0.43 RG 0.8 w 284 467 m 284 447 l S
+0.04 0.43 0.43 RG 0.8 w 280 451 m 284 447 l S
+0.04 0.43 0.43 RG 0.8 w 288 451 m 284 447 l S
+0.92 0.96 0.96 rg 42 397 485 48 re f
+0.04 0.43 0.43 rg BT /F2 12 Tf 1 0 0 1 53 429 Tm (04  Devin / Copilot) Tj ET
+0.10 0.17 0.25 rg BT /F1 10 Tf 1 0 0 1 53 411 Tm (Implement the approved change with SDD, TDD and agent skills.) Tj ET
+0.04 0.43 0.43 RG 0.8 w 284 397 m 284 377 l S
+0.04 0.43 0.43 RG 0.8 w 280 381 m 284 377 l S
+0.04 0.43 0.43 RG 0.8 w 288 381 m 284 377 l S
+0.92 0.96 0.96 rg 42 327 485 48 re f
+0.04 0.43 0.43 rg BT /F2 12 Tf 1 0 0 1 53 359 Tm (05  AIPDLC Gate / OKF) Tj ET
+0.10 0.17 0.25 rg BT /F1 10 Tf 1 0 0 1 53 341 Tm (Enforce deterministic controls and produce trusted proof packets.) Tj ET
+0.04 0.43 0.43 RG 0.8 w 284 327 m 284 307 l S
+0.04 0.43 0.43 RG 0.8 w 280 311 m 284 307 l S
+0.04 0.43 0.43 RG 0.8 w 288 311 m 284 307 l S
+0.92 0.96 0.96 rg 42 257 485 48 re f
+0.04 0.43 0.43 rg BT /F2 12 Tf 1 0 0 1 53 289 Tm (06  Release Confidence) Tj ET
+0.10 0.17 0.25 rg BT /F1 10 Tf 1 0 0 1 53 271 Tm (Verify integrated behaviour, resilience and release readiness.) Tj ET
+0.04 0.43 0.43 RG 0.8 w 284 257 m 284 237 l S
+0.04 0.43 0.43 RG 0.8 w 280 241 m 284 237 l S
+0.04 0.43 0.43 RG 0.8 w 288 241 m 284 237 l S
+0.92 0.96 0.96 rg 42 187 485 48 re f
+0.04 0.43 0.43 rg BT /F2 12 Tf 1 0 0 1 53 219 Tm (07  OKF / Defect Intelligence) Tj ET
+0.10 0.17 0.25 rg BT /F1 10 Tf 1 0 0 1 53 201 Tm (Propose evidence-backed lessons; review before publishing.) Tj ET
+0.04 0.43 0.43 RG 0.8 w 527 211 m 545 211 l S
+0.04 0.43 0.43 RG 0.8 w 545 211 m 545 631 l S
+0.04 0.43 0.43 RG 0.8 w 545 631 m 527 631 l S
+0.04 0.43 0.43 RG 0.8 w 531 635 m 527 631 l S
+0.04 0.43 0.43 RG 0.8 w 531 627 m 527 631 l S
+0.04 0.43 0.43 rg BT /F2 14 Tf 1 0 0 1 42 132 Tm (Trust boundary) Tj ET
+0.10 0.17 0.25 rg BT /F1 11 Tf 1 0 0 1 42 109 Tm (Agents propose; accountable humans approve intent changes, exceptions and policy.) Tj ET
+0.10 0.17 0.25 rg BT /F1 11 Tf 1 0 0 1 42 93 Tm (A deterministic gate checks approved obligations independently of agent claims.) Tj ET
+0.04 0.43 0.43 RG 0.8 w 42 52 m 553 52 l S
+0.31 0.37 0.43 rg BT /F1 9 Tf 1 0 0 1 42 34 Tm (11 DEC 2026  |  v1.0  |  Concept proposal - sanitised example) Tj ET
+0.04 0.43 0.43 rg BT /F2 9 Tf 1 0 0 1 535 34 Tm (2) Tj ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 10 0 R >>
+endobj
+10 0 obj
+<< /Length 3501 >>
+stream
+0.10 0.17 0.25 rg 0 785 595 57 re f
+1 1 1 rg BT /F2 10 Tf 1 0 0 1 42 807 Tm (ENGINEERING STRATEGY  /  INTENT-DRIVEN DEVELOPMENT) Tj ET
+0.04 0.43 0.43 rg BT /F2 10 Tf 1 0 0 1 42 748 Tm (03 / TECHNICAL CONTRACT) Tj ET
+0.10 0.17 0.25 rg BT /F2 25 Tf 1 0 0 1 42 716 Tm (Make intent executable) Tj ET
+0.31 0.37 0.43 rg BT /F1 11 Tf 1 0 0 1 42 692 Tm (Synthetic example: outgoing instant payments) Tj ET
+0.04 0.43 0.43 rg BT /F2 14 Tf 1 0 0 1 42 657 Tm (Illustrative intent contract \(proposed\)) Tj ET
+0.95 0.96 0.97 rg 42 395 511 251 re f
+0.10 0.17 0.25 rg BT /F1 10 Tf 1 0 0 1 54 629 Tm (schemaVersion: 1) Tj ET
+0.10 0.17 0.25 rg BT /F1 10 Tf 1 0 0 1 54 616.5 Tm (intentId: PAY-OUT-001) Tj ET
+0.10 0.17 0.25 rg BT /F1 10 Tf 1 0 0 1 54 604 Tm (revision: 1) Tj ET
+0.10 0.17 0.25 rg BT /F1 10 Tf 1 0 0 1 54 591.5 Tm (objective: Enable outgoing instant payments) Tj ET
+0.10 0.17 0.25 rg BT /F1 10 Tf 1 0 0 1 54 579 Tm (ownerRole: ProductOwner) Tj ET
+0.10 0.17 0.25 rg BT /F1 10 Tf 1 0 0 1 54 566.5 Tm (outcomes:) Tj ET
+0.10 0.17 0.25 rg BT /F1 10 Tf 1 0 0 1 54 554 Tm (  - {id: O1, goal: Prevent duplicate financial posting}) Tj ET
+0.10 0.17 0.25 rg BT /F1 10 Tf 1 0 0 1 54 541.5 Tm (  - {id: O2, goal: Reuse approved capabilities where suitable}) Tj ET
+0.10 0.17 0.25 rg BT /F1 10 Tf 1 0 0 1 54 529 Tm (constraints:) Tj ET
+0.10 0.17 0.25 rg BT /F1 10 Tf 1 0 0 1 54 516.5 Tm (  - approved architecture and scheme requirements) Tj ET
+0.10 0.17 0.25 rg BT /F1 10 Tf 1 0 0 1 54 504 Tm (  - security and recovery controls) Tj ET
+0.10 0.17 0.25 rg BT /F1 10 Tf 1 0 0 1 54 491.5 Tm (verification:) Tj ET
+0.10 0.17 0.25 rg BT /F1 10 Tf 1 0 0 1 54 479 Tm (  - O1: retry and duplicate-delivery integration tests) Tj ET
+0.10 0.17 0.25 rg BT /F1 10 Tf 1 0 0 1 54 466.5 Tm (  - O2: reviewed capability impact and reuse decision) Tj ET
+0.10 0.17 0.25 rg BT /F1 10 Tf 1 0 0 1 54 454 Tm (  - approved requirement-to-test trace; proof packet) Tj ET
+0.10 0.17 0.25 rg BT /F1 10 Tf 1 0 0 1 54 441.5 Tm (approvals:) Tj ET
+0.10 0.17 0.25 rg BT /F1 10 Tf 1 0 0 1 54 429 Tm (  architectureChange: independent_review) Tj ET
+0.10 0.17 0.25 rg BT /F1 10 Tf 1 0 0 1 54 416.5 Tm (  productionRelease: independent_review) Tj ET
+0.04 0.43 0.43 rg BT /F2 14 Tf 1 0 0 1 42 371 Tm (From intent to proof) Tj ET
+0.10 0.17 0.25 rg BT /F1 11 Tf 1 0 0 1 42 348 Tm (RIA identifies affected capabilities; Atlas supplies cited evidence and gaps.) Tj ET
+0.10 0.17 0.25 rg BT /F1 11 Tf 1 0 0 1 42 332 Tm (PRISM maps outcome IDs to requirements, contracts and implementation tasks.) Tj ET
+0.10 0.17 0.25 rg BT /F1 11 Tf 1 0 0 1 42 316 Tm (Devin writes regression tests and code. The gate verifies trusted evidence;) Tj ET
+0.10 0.17 0.25 rg BT /F1 11 Tf 1 0 0 1 42 300 Tm (Release Confidence runs cross-system scenarios and reports actual outcomes.) Tj ET
+0.04 0.43 0.43 rg BT /F2 14 Tf 1 0 0 1 42 272 Tm (Contract semantics) Tj ET
+0.10 0.17 0.25 rg BT /F1 11 Tf 1 0 0 1 42 249 Tm (Use versioned Git artifacts and stable IDs. Bind approvals to exact revisions.) Tj ET
+0.10 0.17 0.25 rg BT /F1 11 Tf 1 0 0 1 42 233 Tm (Unresolved requirements remain UNKNOWN, never implicit PASS. Human owners) Tj ET
+0.10 0.17 0.25 rg BT /F1 11 Tf 1 0 0 1 42 217 Tm (approve trade-offs and measurable thresholds; validate the schema before use.) Tj ET
+0.04 0.43 0.43 RG 0.8 w 42 52 m 553 52 l S
+0.31 0.37 0.43 rg BT /F1 9 Tf 1 0 0 1 42 34 Tm (11 DEC 2026  |  v1.0  |  Concept proposal - sanitised example) Tj ET
+0.04 0.43 0.43 rg BT /F2 9 Tf 1 0 0 1 535 34 Tm (3) Tj ET
+endstream
+endobj
+11 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 12 0 R >>
+endobj
+12 0 obj
+<< /Length 3749 >>
+stream
+0.10 0.17 0.25 rg 0 785 595 57 re f
+1 1 1 rg BT /F2 10 Tf 1 0 0 1 42 807 Tm (ENGINEERING STRATEGY  /  INTENT-DRIVEN DEVELOPMENT) Tj ET
+0.04 0.43 0.43 rg BT /F2 10 Tf 1 0 0 1 42 748 Tm (04 / ADOPTION AND EVIDENCE) Tj ET
+0.10 0.17 0.25 rg BT /F2 25 Tf 1 0 0 1 42 716 Tm (Prove the advantage) Tj ET
+0.31 0.37 0.43 rg BT /F1 11 Tf 1 0 0 1 42 692 Tm (A fair comparative pilot, not a claim of superiority) Tj ET
+0.04 0.43 0.43 rg BT /F2 14 Tf 1 0 0 1 42 657 Tm (Pilot the same approved requirement in both workflows) Tj ET
+0.10 0.17 0.25 rg BT /F1 11 Tf 1 0 0 1 42 634 Tm (Use comparable repositories, agent budgets, access, baseline and review criteria.) Tj ET
+0.10 0.17 0.25 rg BT /F1 11 Tf 1 0 0 1 42 618 Tm (Have independent reviewers assess results against a labelled reference set.) Tj ET
+0.10 0.17 0.25 rg BT /F1 11 Tf 1 0 0 1 42 602 Tm (Modern SDD may already support context, impact analysis and governance.) Tj ET
+0.10 0.17 0.25 rg BT /F2 11 Tf 1 0 0 1 42 574 Tm (Discovery and reuse) Tj ET
+0.31 0.37 0.43 rg BT /F1 10 Tf 1 0 0 1 42 558 Tm (Impact precision/recall; missed requirements; approved capability reuse.) Tj ET
+0.10 0.17 0.25 rg BT /F2 11 Tf 1 0 0 1 42 531 Tm (Engineering and governance) Tj ET
+0.31 0.37 0.43 rg BT /F1 10 Tf 1 0 0 1 42 515 Tm (Rework, architecture violations, evidence integrity and requirement traceability.) Tj ET
+0.10 0.17 0.25 rg BT /F2 11 Tf 1 0 0 1 42 488 Tm (Delivery and operations) Tj ET
+0.31 0.37 0.43 rg BT /F1 10 Tf 1 0 0 1 42 472 Tm (Lead time, agent cost, human interventions and escaped or repeated defects.) Tj ET
+0.04 0.43 0.43 rg BT /F2 14 Tf 1 0 0 1 42 445 Tm (Implementation priorities) Tj ET
+0.10 0.17 0.25 rg BT /F1 11 Tf 1 0 0 1 42 422 Tm (1. Audit existing capabilities and map gaps to an agreed intent schema.) Tj ET
+0.10 0.17 0.25 rg BT /F1 11 Tf 1 0 0 1 42 406 Tm (2. Propagate stable intent IDs through specs, work items, tests and proof.) Tj ET
+0.10 0.17 0.25 rg BT /F1 11 Tf 1 0 0 1 42 390 Tm (3. Pilot outcome verification; add approved lessons through existing OKF flow.) Tj ET
+0.10 0.17 0.25 rg BT /F1 11 Tf 1 0 0 1 42 374 Tm (4. Compare results and scale only after independent review.) Tj ET
+0.04 0.43 0.43 rg BT /F2 14 Tf 1 0 0 1 42 346 Tm (Technical constraints) Tj ET
+0.10 0.17 0.25 rg BT /F1 11 Tf 1 0 0 1 42 323 Tm (No new database or hosted LLM for the gate. Preserve agent independence,) Tj ET
+0.10 0.17 0.25 rg BT /F1 11 Tf 1 0 0 1 42 307 Tm (protected policy, deterministic build failures and reviewed learning proposals.) Tj ET
+0.04 0.43 0.43 rg BT /F2 14 Tf 1 0 0 1 42 279 Tm (Reading and terminology) Tj ET
+0.10 0.17 0.25 rg BT /F2 10 Tf 1 0 0 1 42 256 Tm (Manning: Introduction to Intent-Driven Development) Tj ET
+0.31 0.37 0.43 rg BT /F1 9 Tf 1 0 0 1 42 242 Tm (https://www.manning.com/preview/spec-driven-development/chapter-1) Tj ET
+0.10 0.17 0.25 rg BT /F2 10 Tf 1 0 0 1 42 222 Tm (Microsoft Research: Intent Formalization \(2026\)) Tj ET
+0.31 0.37 0.43 rg BT /F1 9 Tf 1 0 0 1 42 208 Tm (https://arxiv.org/abs/2603.17150) Tj ET
+0.10 0.17 0.25 rg BT /F2 10 Tf 1 0 0 1 42 188 Tm (Anthropic: Effective context engineering for AI agents) Tj ET
+0.31 0.37 0.43 rg BT /F1 9 Tf 1 0 0 1 42 174 Tm (https://www.anthropic.com/research/effective-context-engineering-for-ai-agents) Tj ET
+0.31 0.37 0.43 rg BT /F1 9 Tf 1 0 0 1 42 152 Tm (IDD is emerging terminology; architecture mapping and contract are proposals.) Tj ET
+0.31 0.37 0.43 rg BT /F1 9 Tf 1 0 0 1 42 139 Tm (No source audit, comparative test results or production certification is claimed.) Tj ET
+0.04 0.43 0.43 RG 0.8 w 42 52 m 553 52 l S
+0.31 0.37 0.43 rg BT /F1 9 Tf 1 0 0 1 42 34 Tm (11 DEC 2026  |  v1.0  |  Concept proposal - sanitised example) Tj ET
+0.04 0.43 0.43 rg BT /F2 9 Tf 1 0 0 1 535 34 Tm (4) Tj ET
+endstream
+endobj
+xref
+0 13
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000134 00000 n 
+0000000204 00000 n 
+0000000279 00000 n 
+0000000415 00000 n 
+0000003597 00000 n 
+0000003733 00000 n 
+0000007491 00000 n 
+0000007628 00000 n 
+0000011181 00000 n 
+0000011319 00000 n 
+trailer
+<< /Size 13 /Root 1 0 R >>
+startxref
+15120
+%%EOF
